@@ -1,4 +1,4 @@
--- Create the database (already completed)
+-- Create the database
 --CREATE DATABASE Primeor_ECommerce
 
 -- Select the database
